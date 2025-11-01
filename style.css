@@ -1,0 +1,122 @@
+/* Đặt font chung và tối ưu hóa cho di động */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fce4e4; 
+    /* Ảnh nền trái tim */
+    background-image: url('https://files.catbox.moe/37hx70.jpg'); 
+    background-size: 100px; /* Giảm kích thước họa tiết cho màn hình nhỏ */
+}
+
+.container {
+    padding: 10px; /* Giảm padding tổng thể */
+    width: 100%;
+    max-width: 400px; 
+}
+
+/* Định kiểu cho thẻ pop-up chính */
+.card {
+    background-color: #ffe8e8;
+    border-radius: 25px;
+    padding: 20px; /* Giảm padding thẻ */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 350px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Ẩn/Hiện các trang */
+.hidden-page {
+    display: none !important;
+}
+.active-page {
+    display: block;
+}
+
+/* === STYLE CHUNG === */
+
+.image-wrapper img, .mouse-image {
+    width: 120px; /* Giảm kích thước ảnh chính */
+    height: auto;
+    border-radius: 15px; 
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.question {
+    font-size: 1.3em; /* Giảm cỡ chữ */
+    color: #a87272; 
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative; 
+    height: 70px; 
+    width: 100%; 
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1em; /* Giảm cỡ chữ nút */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s, top 0.1s linear, left 0.1s linear; 
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn.yes {
+    background-color: #f7a0a0; 
+    color: white;
+}
+
+.btn.no {
+    background-color: #fff0f0; 
+    color: #a87272;
+}
+
+.no-button-absolute {
+    position: absolute; 
+}
+
+/* === STYLE TRANG SINH NHẬT (birthday-page) === */
+
+.birthday-card {
+    padding: 20px;
+}
+
+.message-header, .message-body, .signature {
+    color: #a87272;
+    text-align: left; 
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.message-header {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.message-body {
+    font-size: 0.95em;
+    line-height: 1.4;
+}
+
+.signature {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 15px;
+}
